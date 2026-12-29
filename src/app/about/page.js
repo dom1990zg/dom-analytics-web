@@ -50,6 +50,7 @@ const content = {
       { value: '40', suffix: '+', label: 'Countries where we have delivered data programs' },
       { value: '300', suffix: '%', label: 'Average revenue growth across monetization engagements' },
     ]},
+    recognition: { label: 'RECOGNITION', text: 'Listed among the best fractional CDO services in Europe by Digital Reference', meta: 'December 2026', link: 'Read the feature' },
     story: { label: 'OUR STORY', title: 'Built from the data layer up', col1: '<p>Dom Analytics was founded in 2023 by people who had spent over a decade inside the data. Not consulting from the outside, but <em>doing the actual work</em>: building BI departments, running data audits, designing monetization strategies and sitting in the room when the numbers changed the direction of the business.</p><p>Our background is in telecommunications, one of the most data-intensive industries in the world. We learned how to work with <em>massive, complex, real-time datasets</em> and turn them into strategies that generated hundreds of percent in revenue growth for the networks we worked with.</p>', col2: '<p>The methodology we developed in telecom translates directly to any data-rich business. The principles are the same: <em>clean the foundation, govern the flow, build the intelligence layer, then monetize the asset</em>. That is the Dom Analytics approach and it works across industries.</p><p>Today we bring that same rigor to companies across sectors, helping them stop sitting on untapped data and start building the infrastructure that makes every decision smarter, every strategy sharper and every revenue stream more visible.</p>' },
     cta: { title: 'Want a second opinion on your data?', sub: 'Tell us where your data is today and we will show you where it can take you.', btn: 'Start the conversation' },
   },
@@ -71,6 +72,7 @@ const content = {
       { value: '40', suffix: '+', label: 'Zemalja gdje smo isporu\u010dili data programe' },
       { value: '300', suffix: '%', label: 'Prosje\u010dan rast prihoda kroz monetizacijske projekte' },
     ]},
+    recognition: { label: 'PRIZNANJA', text: 'Uvr\u0161teni me\u0111u najbolje fractional CDO usluge u Europi prema Digital Referenceu', meta: 'Prosinac 2026', link: 'Pro\u010ditajte \u010dlanak' },
     story: { label: 'NA\u0160A PRI\u010cA', title: 'Izgra\u0111eni od podatkovnog sloja prema gore', col1: '<p>Dom Analytics je osnovan 2023. od strane ljudi koji su proveli vi\u0161e od desetlje\u0107a unutar podataka. Ne konzultiraju\u0107i izvana, ve\u0107 <em>radi\u010400610i stvarni posao</em>: gradili smo BI odjele, provodili data audite, dizajnirali strategije monetizacije i sjedili u sobi kada su brojevi promijenili smjer poslovanja.</p><p>Na\u0161a pozadina je u telekomunikacijama, jednoj od najintenzivnijih industrija po koli\u010dini podataka na svijetu. Nau\u010dili smo raditi s <em>masivnim, slo\u017eenim skupovima podataka u realnom vremenu</em> i pretvarati ih u strategije koje su generirao stotine posto rasta prihoda.</p>', col2: '<p>Metodologija koju smo razvili u telekomu izravno se primjenjuje na svaki posao bogat podacima. Principi su isti: <em>o\u010distiti temelj, upravljati tokom, izgraditi sloj inteligencije, zatim monetizirati resurs</em>. To je Dom Analytics pristup i funkcionira u svim industrijama.</p><p>Danas donosimo isti rigor tvrtkama iz razli\u010ditih sektora, pomazu\u0107i im da prestanu sjediti na neizkori\u0161tenim podacima i po\u010dnu graditi infrastrukturu koja svaku odluku \u010dini pametnijom i svaki tok prihoda vidljivijim.</p>' },
     cta: { title: 'Želite drugo mišljenje o svojim podacima?', sub: 'Recite nam gdje su va\u0161i podaci danas i pokazat \u0107emo vam kamo vas mogu odvesti.', btn: 'Pokrenite razgovor' },
   },
@@ -145,6 +147,19 @@ export default function About() {
           <div className="numbers-grid" style={{ marginTop: 56 }}>
             {t.numbers.items.map((n, i) => (<div key={i} className="number-item"><div className="number-value"><AnimatedCounter value={n.value} suffix={n.suffix} duration={2000 + i * 300} /></div><div className="number-label">{n.label}</div></div>))}
           </div>
+        </div>
+      </section>
+
+      <section className="about-recognition">
+        <div className="about-recognition-inner">
+          <LineReveal><p className="section-label" style={{ marginBottom: 0 }}>{t.recognition.label}</p></LineReveal>
+          <LineReveal delay={0.15}>
+            <p className="recognition-text">
+              {t.recognition.text}
+              <span className="recognition-meta"> · {t.recognition.meta} · </span>
+              <a href="https://www.digitalreference.co/insights/engineering-professionals/best-fractional-cdo-services-in-europe" target="_blank" rel="noopener noreferrer" className="recognition-link">{t.recognition.link} &#8599;</a>
+            </p>
+          </LineReveal>
         </div>
       </section>
 

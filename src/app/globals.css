@@ -278,6 +278,12 @@ body *{cursor:none}
 .number-item{text-align:center}
 .number-value{font-family:var(--font-d);font-size:clamp(40px,5vw,64px);font-weight:700;color:var(--teal);line-height:1;margin-bottom:12px}
 .number-label{font-size:14px;color:var(--text-dim);letter-spacing:0.5px}
+.about-recognition{padding:36px 40px;border-bottom:1px solid rgba(255,255,255,0.05)}
+.about-recognition-inner{max-width:1200px;margin:0 auto;display:flex;align-items:baseline;gap:48px}
+.recognition-text{font-size:15px;color:var(--text);line-height:1.6}
+.recognition-meta{color:var(--text-dim)}
+.recognition-link{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(0,194,203,0.3);transition:border-color 0.3s}
+.recognition-link:hover{border-color:var(--teal)}
 .about-story{padding:100px 40px;max-width:1200px;margin:0 auto}
 .about-story-content{display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:48px;align-items:start}
 .about-story-col p{font-size:16px;color:var(--text-dim);line-height:1.8;margin-bottom:20px}
@@ -307,6 +313,8 @@ body *{cursor:none}
   .values-grid{grid-template-columns:1fr}
   .numbers-grid{grid-template-columns:repeat(2,1fr);gap:32px}
   .about-story-content{grid-template-columns:1fr;gap:40px}
+  .about-recognition{padding:32px 24px}
+  .about-recognition-inner{flex-direction:column;gap:12px}
   .page-hero{padding:140px 24px 80px}
   .big-footer-top{grid-template-columns:1fr;gap:40px}
   .projects-grid{grid-template-columns:1fr}
